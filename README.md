@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Rohit Rathod - Software, Cloud, AI and IoT"/>
+<img src="header-v2.svg" width="100%" alt="Rohit Rathod - Software, Cloud, AI and IoT"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF5C93&center=true&vCenter=true&width=800&lines=Hey+there!+I'm+Rohit+Rathod;Backend+%26+Full+Stack+Developer;AWS+Certified+Cloud+Practitioner;Building+Microservices+%26+Distributed+Systems;Developing+AI+Agents+%26+RAG+Systems;Connecting+Software+with+Hardware" alt="What I do"/>
 
@@ -15,7 +15,7 @@
 
 </div>
 
-<img src="about.svg" width="100%" alt="About Me"/>
+<img src="about-v2.svg" width="100%" alt="About Me"/>
 
 I am a final year Electronics and Communication Engineering student. I have worked as a backend developer and I like building software that is reliable and can grow. I have worked on business apps, microservices, cloud, AI, mobile apps and embedded systems.
 
@@ -33,7 +33,7 @@ Now learning: Distributed Systems, Advanced .NET, Infrastructure as Code, AI Age
 Motto: Understand deeply. Build simply. Keep improving.
 ```
 
-<img src="work.svg" width="100%" alt="Work Experience"/>
+<img src="work-v2.svg" width="100%" alt="Work Experience"/>
 
 <table>
 <tr>
@@ -77,7 +77,7 @@ Motto: Understand deeply. Build simply. Keep improving.
 </table>
 
 
-<img src="skills.svg" width="100%" alt="Skills"/>
+<img src="skills-v2.svg" width="100%" alt="Skills"/>
 
 <table>
 <tr><td width="20%"><b>Languages</b></td><td>
@@ -216,7 +216,7 @@ xUnit, Serilog, Docker Compose
 </table>
 
 
-<img src="projects.svg" width="100%" alt="Projects"/>
+<img src="projects-v2.svg" width="100%" alt="Projects"/>
 
 ## 🏗️ Business Apps and .NET
 
@@ -553,7 +553,7 @@ flowchart LR
 - Test what you assume.
 - Use AI as a tool, not in place of understanding.
 
-<img src="research.svg" width="100%" alt="Research"/>
+<img src="research-v2.svg" width="100%" alt="Research"/>
 
 ### 📡 Power Allocation in 5G
 **A Channel-Gain and Compatibility-Aware Greedy Approach for QoS-Constrained NOMA Under Imperfect CSI**
@@ -568,7 +568,7 @@ I co-authored this simulation study on downlink power-domain NOMA for mobile bro
 
 `5G` `NOMA` `MATLAB` `QoS` `CSI` `SIC` `Wireless`
 
-<img src="awards.svg" width="100%" alt="Awards and Certificate"/>
+<img src="awards-v2.svg" width="100%" alt="Awards and Certificate"/>
 
 | | |
 |:-:|:--|
@@ -577,7 +577,7 @@ I co-authored this simulation study on downlink power-domain NOMA for mobile bro
 | 🔬 | **Wireless research**<br/>Co-authored a study on 5G NOMA power allocation |
 | ☁️ | **AWS Certified Cloud Practitioner (CLF-C02)**<br/>July 2026 to July 2029. Covers cloud basics, security, networking, storage, compute and costs |
 
-<img src="stats.svg" width="100%" alt="GitHub Stats"/>
+<img src="stats-v2.svg" width="100%" alt="GitHub Stats"/>
 
 <div align="center">
 
@@ -596,7 +596,7 @@ I co-authored this simulation study on downlink power-domain NOMA for mobile bro
 
 </div>
 
-<img src="learning.svg" width="100%" alt="What I Am Learning"/>
+<img src="learning-v2.svg" width="100%" alt="What I Am Learning"/>
 
 | Area | Topics |
 |:--|:--|
@@ -605,14 +605,14 @@ I co-authored this simulation study on downlink power-domain NOMA for mobile bro
 | 🤖 AI | Multiple agents, advanced RAG, testing LLMs, AI automation, context and memory |
 | ⚙️ Hardware | Industrial IoT, edge computing, predictive maintenance, connected devices |
 
-<img src="education.svg" width="100%" alt="Education"/>
+<img src="education-v2.svg" width="100%" alt="Education"/>
 
 ### 🎓 Shri Ramdeobaba College of Engineering and Management
 **B.Tech in Electronics and Communication Engineering** | Nagpur, Maharashtra | 2023 to 2027
 
 Main subjects: Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Microprocessors and Microcontrollers, Analog and Digital Electronics, Communication Systems, IoT
 
-<img src="contact.svg" width="100%" alt="Contact Me"/>
+<img src="contact-v2.svg" width="100%" alt="Contact Me"/>
 
 <div align="center">
 
@@ -622,6 +622,6 @@ I would like to work with others on backend, cloud, AI and connected devices.
 
 ### `while (alive) { learn(); build(); improve(); }`
 
-<img src="footer.svg" width="100%" alt="Thanks for visiting"/>
+<img src="footer-v2.svg" width="100%" alt="Thanks for visiting"/>
 
 </div>
