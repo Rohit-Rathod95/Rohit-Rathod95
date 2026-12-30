@@ -1,518 +1,341 @@
-
-<!-- ═══════════════════ HEADER ═══════════════════ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:1D4ED8,100:06B6D4&height=250&section=header&text=ROHIT%20RATHOD&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineering%20%7C%20Cloud%20%7C%20AI%20%7C%20IoT&descSize=19&descAlignY=56&animation=fadeIn"/>
+<img src="assets/header.svg" width="100%" alt="Rohit Rathod - Software, Cloud, AI and IoT"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Hey+there!+I'm+Rohit+Rathod;Backend+%26+Full+Stack+Developer;AWS+Certified+Cloud+Practitioner;Building+Microservices+%26+Distributed+Systems;Developing+AI+Agents+%26+RAG+Systems;Connecting+Software+with+Hardware" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF5C93&center=true&vCenter=true&width=800&lines=Hey+there!+I'm+Rohit+Rathod;Backend+%26+Full+Stack+Developer;AWS+Certified+Cloud+Practitioner;Building+Microservices+%26+Distributed+Systems;Developing+AI+Agents+%26+RAG+Systems;Connecting+Software+with+Hardware" alt="What I do"/>
 
-<br/>
+<a href="https://portfolio-kj3k.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff5c93?style=for-the-badge&logo=vercel&logoColor=white&labelColor=14122b" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/rohit-rathod-31400a292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=14122b" alt="LinkedIn"/></a> <a href="mailto:rohit2703rathod@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=14122b" alt="Email"/></a> <a href="https://codolio.com/profile/rohit_rathod"><img src="https://img.shields.io/badge/Codolio-6366F1?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=14122b" alt="Codolio"/></a>
 
-<a href="https://portfolio-kj3k.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/rohit-rathod-31400a292/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:rohit2703rathod@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://codolio.com/profile/rohit_rathod">
-<img src="https://img.shields.io/badge/CODOLIO-PROFILE-6366F1?style=for-the-badge"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=Rohit-Rathod95&label=PROFILE+VIEWS&color=ff5c93&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/Rohit-Rathod95?label=FOLLOWERS&style=flat-square&color=46c7f4" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/Rohit-Rathod95?label=STARS&style=flat-square&color=ffd84d" alt="Stars"/>
+<img src="https://img.shields.io/badge/GRADUATING-2027-ff5c93?style=flat-square" alt="Graduating 2027"/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Rohit-Rathod95&label=PROFILE+VIEWS&color=0284C7&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/Rohit-Rathod95?label=FOLLOWERS&style=flat-square&color=0284C7"/>
-<img src="https://img.shields.io/github/stars/Rohit-Rathod95?label=STARS&style=flat-square&color=0284C7"/>
-<img src="https://img.shields.io/badge/GRADUATING-2027-06B6D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS-CERTIFIED-FF9900?style=flat-square&logo=amazonwebservices"/>
-
-<br/><br/>
-
-**Building reliable software. Designing intelligent systems. Connecting the digital and physical worlds.**
+**I build software that works well, smart systems, and projects that connect software with hardware.**
 
 </div>
 
-<!-- ═══════════════════ ABOUT ME ═══════════════════ -->
+<img src="assets/about.svg" width="100%" alt="About Me"/>
 
-## 👨‍💻 About Me
+I am a final year Electronics and Communication Engineering student. I have worked as a backend developer and I like building software that is reliable and can grow. I have worked on business apps, microservices, cloud, AI, mobile apps and embedded systems.
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
-
-I'm a final-year Electronics and Communication Engineering undergraduate with professional backend development experience and a strong interest in building reliable, scalable and intelligent software systems.
-
-My engineering journey spans enterprise applications, microservices, cloud-native architectures, artificial intelligence, mobile applications and embedded systems.
-
-```typescript
-const rohit = {
-  name: "Rohit Rathod",
-  location: "India 🇮🇳",
-  education: "B.Tech ECE | 2023–2027",
-  university: "SRCOEM, Nagpur",
-
-  experience: [
-    "Backend Developer Intern @ SyncUp",
-    "Backend Developer Intern @ Aylark"
-  ],
-
-  certification: "AWS Certified Cloud Practitioner",
-
-  primaryFocus: [
-    "Backend Engineering",
-    "Full Stack Development",
-    "Cloud-Native Systems",
-    "Artificial Intelligence"
-  ],
-
-  additionalInterests: [
-    "Mobile Development",
-    "Embedded Systems & IoT",
-    "Wireless Communication Research"
-  ],
-
-  currentlyExploring: [
-    "Distributed Systems",
-    "Advanced .NET Architecture",
-    "Infrastructure as Code",
-    "AI Agent Orchestration"
-  ],
-
-  philosophy: "Understand deeply. Build simply. Improve continuously."
-};
+```yaml
+# Player Card
+Name: Rohit Rathod
+Location: India 🇮🇳
+College: SRCOEM, Nagpur
+Degree: B.Tech ECE (2023-2027)
+Experience: Backend Developer Intern at SyncUp and Aylark
+Certificate: AWS Certified Cloud Practitioner
+Main focus: Backend, Full Stack, Cloud, AI
+Also like: Mobile apps, Embedded Systems and IoT, Wireless research
+Now learning: Distributed Systems, Advanced .NET, Infrastructure as Code, AI Agents
+Motto: Understand deeply. Build simply. Keep improving.
 ```
 
-<br clear="both"/>
-
-<!-- ═══════════════════ PROFESSIONAL EXPERIENCE ═══════════════════ -->
-
-## 💼 Professional Experience
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
-### 🚀 SyncUp — Backend Developer Intern
-
-![Duration](https://img.shields.io/badge/March_2026-April_2026-0284C7?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square)
-
-Contributed to an AI-powered recruitment platform within a microservices-based architecture.
-
-**Key Contributions**
-
-- Developed interview-service functionality using TypeScript, Node.js, Prisma and PostgreSQL.
-- Implemented Redis-based distributed locking to handle concurrent operations.
-- Worked with AWS RDS for relational database operations.
-- Developed Gemini-powered interview generation workflows using webhook-based orchestration.
-- Integrated MSG91 WhatsApp automation for real-time communication.
-- Contributed to the Mock Interview frontend using Next.js and TypeScript.
-- Worked within a containerized microservices environment using Docker and NATS.
-- Collaborated through Git-based development and pull requests.
-
-**Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=ts,nodejs,express,nextjs,postgres,mongodb,redis,prisma,docker,aws,git&theme=dark"/>
-
-![NATS](https://img.shields.io/badge/NATS-Messaging-27AAE1?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-AI_Integration-4285F4?style=flat-square)
-![MSG91](https://img.shields.io/badge/MSG91-WhatsApp_API-25D366?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-
-### 💻 Aylark — Backend Developer Intern
-
-![Duration](https://img.shields.io/badge/December_2025-March_2026-0284C7?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square)
-
-Developed backend services for business management and CRM applications.
-
-**Key Contributions**
-
-- Developed REST APIs using Node.js, Express.js and PostgreSQL.
-- Implemented OTP-based authentication and JWT authorization.
-- Built owner, salon, branch and employee management workflows.
-- Developed employee attendance and work-log management functionality.
-- Contributed to offers, cash register and end-of-day reporting workflows.
-- Integrated Fast2SMS and Meta APIs for communication automation.
-- Worked with PostgreSQL and Supabase for database management.
-- Explored React Native development alongside backend responsibilities.
-
-**Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=js,nodejs,express,postgres,supabase,react,git,postman&theme=dark"/>
-
-![JWT](https://img.shields.io/badge/JWT-Authentication-000000?style=flat-square&logo=jsonwebtokens)
-![REST](https://img.shields.io/badge/REST-APIs-0284C7?style=flat-square)
-![Meta](https://img.shields.io/badge/Meta-API-0467DF?style=flat-square&logo=meta)
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════ ENGINEERING DOMAINS ═══════════════════ -->
-
-## 🧩 Engineering Domains
+<img src="assets/work.svg" width="100%" alt="Work Experience"/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ Software Engineering
+### 🚀 SyncUp
+**Backend Developer Intern | March 2026 to April 2026**
+
+- Worked on an AI recruitment platform built with microservices
+- Built interview service features with TypeScript, Node.js, Prisma and PostgreSQL
+- Used Redis distributed locking to handle actions happening at the same time
+- Worked with AWS RDS
+- Built Gemini interview generation flows using webhooks
+- Added MSG91 WhatsApp messages
+- Worked on the Mock Interview frontend with Next.js and TypeScript
+- Worked with Docker and NATS
+- Used Git and pull requests
+
+`TypeScript` `Node.js` `Express` `Next.js` `PostgreSQL` `MongoDB` `Redis` `Prisma` `Docker` `AWS` `NATS` `Gemini` `MSG91` `Git`
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Aylark
+**Backend Developer Intern | December 2025 to March 2026**
+
+- Built backend services for business management and CRM apps
+- Made REST APIs with Node.js, Express.js and PostgreSQL
+- Added OTP login and JWT authorization
+- Built owner, salon, branch and employee management
+- Built employee attendance and work logs
+- Worked on offers, cash register and end of day reports
+- Added Fast2SMS and Meta APIs
+- Used PostgreSQL and Supabase
+- Tried React Native along with backend work
+
+`JavaScript` `Node.js` `Express` `PostgreSQL` `Supabase` `React` `JWT` `REST` `Meta API` `Git` `Postman`
+
+</td>
+</tr>
+</table>
+
+
+<img src="assets/skills.svg" width="100%" alt="Skills"/>
+
+<table>
+<tr><td width="20%"><b>Languages</b></td><td>
+
+<img src="https://skillicons.dev/icons?i=cs,ts,js,python,java,c,cpp,matlab&theme=dark" alt="cs,ts,js,python,java,c,cpp,matlab"/>
+
+
+
+</td></tr>
+<tr><td width="20%"><b>Backend</b></td><td>
+
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,fastapi,flask&theme=dark" alt="dotnet,nodejs,express,fastapi,flask"/><br/><br/>
+
+ASP.NET Core, .NET 10, Entity Framework Core, LINQ, YARP Gateway, REST APIs, WebSockets, NATS
+
+</td></tr>
+<tr><td width="20%"><b>Frontend</b></td><td>
+
+<img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,tailwind,vite,rxjs&theme=dark" alt="react,angular,nextjs,html,css,tailwind,vite,rxjs"/>
+
+
+
+</td></tr>
+<tr><td width="20%"><b>Cloud and DevOps</b></td><td>
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,linux,git,github,vercel&theme=dark" alt="aws,terraform,docker,linux,git,github,vercel"/>
+
+Lambda, API Gateway, EC2, ECS Fargate, ECR, S3, RDS, SQS, SNS, Step Functions, EventBridge, IAM, VPC, Secrets Manager, Textract
+
+</td></tr>
+<tr><td width="20%"><b>Databases</b></td><td>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,dynamodb,firebase,supabase&theme=dark" alt="postgres,mysql,mongodb,redis,dynamodb,firebase,supabase"/>
+
+SQL Server, pgvector, Prisma
+
+</td></tr>
+<tr><td width="20%"><b>Hardware</b></td><td>
+
+<img src="https://skillicons.dev/icons?i=arduino,c,cpp,matlab&theme=dark" alt="arduino,c,cpp,matlab"/>
+
+ESP32, I2C, SPI, UART, ADC, GPIO, 1-Wire, Keil, Proteus
+
+</td></tr>
+<tr><td width="20%"><b>Tools</b></td><td>
+
+<img src="https://skillicons.dev/icons?i=visualstudio,vscode,postman,git,github,vitest,bash&theme=dark" alt="visualstudio,vscode,postman,git,github,vitest,bash"/>
+
+xUnit, Serilog, Docker Compose
+
+</td></tr>
+<tr><td><b>Mobile</b></td><td>
+
+`React Native` `Expo` `Expo Router` `Google ML Kit` `AsyncStorage` `OCR` `Geolocation`
+
+</td></tr>
+<tr><td><b>AI and ML</b></td><td>
+
+`Google Gemini` `AWS Bedrock` `LangChain` `LangGraph` `Hugging Face` `RAG Pipelines` `AI Agents` `FAISS` `XGBoost` `n8n` `Groq` `Deepgram` `Function Calling`
+
+</td></tr>
+<tr><td><b>APIs</b></td><td>
+
+`Twilio` `Meta API` `MSG91` `Fast2SMS` `Google Maps` `Google Cloud TTS` `Webhooks`
+
+</td></tr>
+</table>
+
+### What I work on
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏗️ Software
+**Building apps**
 
 - REST APIs and microservices
 - Clean Architecture
-- Authentication and authorization
+- Login and permissions
 - Database design
-- Concurrency management
-- Distributed locking
+- Concurrency and distributed locking
 - Unit and integration testing
+
+`Backend`
 
 </td>
 <td width="50%" valign="top">
 
-### ☁️ Cloud & DevOps
+### ☁️ Cloud
+**Running apps**
 
-- AWS serverless architectures
-- Event-driven systems
+- AWS serverless
+- Event driven systems
 - Infrastructure as Code
-- Docker containerization
+- Docker
 - ECS Fargate and ECR
-- IAM and secrets management
+- IAM and secrets
+
+`AWS`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Artificial Intelligence
+### 🤖 AI
+**Smart features**
 
-- Retrieval-Augmented Generation
-- Multi-agent architectures
+- Retrieval Augmented Generation (RAG)
+- Multi agent systems
 - LLM function calling
 - LangChain and LangGraph
-- Multimodal AI applications
-- AI evaluation workflows
+- Apps that use text, images and voice
+- AI testing
+
+`AI`
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Embedded Systems & IoT
+### ⚙️ Embedded and IoT
+**Working with hardware**
 
-- ESP32 firmware development
-- Sensor data acquisition
-- Hardware-software integration
-- Real-time telemetry
+- ESP32 firmware
+- Reading sensor data
+- Connecting hardware and software
+- Live data
 - Predictive maintenance
-- Wireless communication research
+- Wireless research
+
+`IoT`
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════ TECH STACK ═══════════════════ -->
 
-## 🛠️ Technology Arsenal
+<img src="assets/projects.svg" width="100%" alt="Projects"/>
 
-<div align="center">
-
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=cs,ts,js,python,java,c,cpp,matlab&theme=dark"/>
-
-### ⚡ Backend Development
-
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,fastapi,flask&theme=dark"/>
-
-<br/>
-
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet)
-![EF Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square)
-![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=flat-square)
-![YARP](https://img.shields.io/badge/YARP_Gateway-2563EB?style=flat-square)
-![REST](https://img.shields.io/badge/REST_APIs-0891B2?style=flat-square)
-![WebSocket](https://img.shields.io/badge/WebSockets-0F172A?style=flat-square)
-![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square)
-
-### 🎨 Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,tailwind,vite,rxjs&theme=dark"/>
-
-### 📱 Mobile Development
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![ML Kit](https://img.shields.io/badge/Google_ML_Kit-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
-![Expo Router](https://img.shields.io/badge/Expo_Router-000020?style=flat-square)
-![AsyncStorage](https://img.shields.io/badge/AsyncStorage-0891B2?style=flat-square)
-![OCR](https://img.shields.io/badge/OCR-4285F4?style=flat-square)
-![Geolocation](https://img.shields.io/badge/Geolocation-34A853?style=flat-square)
-
-### ☁️ Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,terraform,docker,linux,git,github,vercel&theme=dark"/>
-
-<br/>
-
-![Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square)
-![ECS](https://img.shields.io/badge/ECS_Fargate-FF9900?style=flat-square)
-![ECR](https://img.shields.io/badge/ECR-FF9900?style=flat-square)
-![S3](https://img.shields.io/badge/S3-569A31?style=flat-square)
-![RDS](https://img.shields.io/badge/RDS-527FFF?style=flat-square)
-![SQS](https://img.shields.io/badge/SQS-FF4F8B?style=flat-square)
-![SNS](https://img.shields.io/badge/SNS-FF4F8B?style=flat-square)
-![Step Functions](https://img.shields.io/badge/Step_Functions-FF4F8B?style=flat-square)
-![EventBridge](https://img.shields.io/badge/EventBridge-FF4F8B?style=flat-square)
-![IAM](https://img.shields.io/badge/IAM-DD344C?style=flat-square)
-![VPC](https://img.shields.io/badge/VPC-8C4FFF?style=flat-square)
-![Secrets Manager](https://img.shields.io/badge/Secrets_Manager-DD344C?style=flat-square)
-![Textract](https://img.shields.io/badge/Textract-01A88D?style=flat-square)
-
-### 🗄️ Databases & Caching
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,dynamodb,firebase,supabase&theme=dark"/>
-
-<br/>
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-### 🧠 Artificial Intelligence & Machine Learning
-
-![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Bedrock](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-<br/>
-
-![RAG](https://img.shields.io/badge/RAG_Pipelines-2563EB?style=flat-square)
-![Agents](https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Deepgram](https://img.shields.io/badge/Deepgram-13EF93?style=flat-square)
-![Function Calling](https://img.shields.io/badge/Function_Calling-7C3AED?style=flat-square)
-
-### 🔌 Embedded Systems & IoT
-
-<img src="https://skillicons.dev/icons?i=arduino,c,cpp,matlab&theme=dark"/>
-
-<br/>
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![I2C](https://img.shields.io/badge/I2C-0891B2?style=flat-square)
-![SPI](https://img.shields.io/badge/SPI-0891B2?style=flat-square)
-![UART](https://img.shields.io/badge/UART-0891B2?style=flat-square)
-![ADC](https://img.shields.io/badge/ADC-0891B2?style=flat-square)
-![GPIO](https://img.shields.io/badge/GPIO-0891B2?style=flat-square)
-![1-Wire](https://img.shields.io/badge/1--Wire-0891B2?style=flat-square)
-![Keil](https://img.shields.io/badge/Keil-008000?style=flat-square)
-![Proteus](https://img.shields.io/badge/Proteus-1C79B3?style=flat-square)
-
-### 🔗 APIs & Integrations
-
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio)
-![Meta](https://img.shields.io/badge/Meta_API-0467DF?style=flat-square&logo=meta)
-![MSG91](https://img.shields.io/badge/MSG91-25D366?style=flat-square)
-![Fast2SMS](https://img.shields.io/badge/Fast2SMS-2563EB?style=flat-square)
-![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps)
-![Google TTS](https://img.shields.io/badge/Google_Cloud_TTS-4285F4?style=flat-square)
-![Webhooks](https://img.shields.io/badge/Webhooks-0891B2?style=flat-square)
-
-### 🧪 Testing & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=visualstudio,vscode,postman,git,github,vitest,bash&theme=dark"/>
-
-<br/>
-
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square)
-![Serilog](https://img.shields.io/badge/Serilog-0F172A?style=flat-square)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-</div>
-
-<!-- ═══════════════════ FEATURED PROJECTS ═══════════════════ -->
-
-## 🚀 Featured Engineering Projects
-
-<div align="center">
-
-**Enterprise Software • Cloud Infrastructure • AI Systems • Mobile Applications • Industrial IoT**
-
-</div>
-
-### 🏗️ Enterprise Software & .NET
+## 🏗️ Business Apps and .NET
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🏦 Banking360
+**Customer management for banks (team project)**
 
-![Architecture](https://img.shields.io/badge/Architecture-Microservices-2563EB?style=flat-square)
-
-**Banking Customer Relationship Management**
-
-Collaboratively built an internal banking CRM using five ASP.NET Core microservices.
-
+- Five ASP.NET Core microservices
 - YARP API Gateway
-- Independent SQL Server databases
+- Separate SQL Server databases
 - Identity and Customer APIs
-- JWT, RBAC and token revocation
-- Relationship-manager assignments
-- Partial service failure handling
-- 29 passing xUnit and 6 Angular tests recorded during validation
-
-**Stack**
+- JWT, role based access and token revoking
+- Relationship manager assignments
+- Keeps working when one service partly fails
+- 29 xUnit and 6 Angular tests passed during checking
 
 `C#` `ASP.NET Core` `Angular` `EF Core` `SQL Server` `YARP`
 
-<a href="https://github.com/Rohit-Rathod95/banking-customer-360-crm">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0284C7?style=for-the-badge&logo=github"/>
-</a>
+**[View project ➜](https://github.com/Rohit-Rathod95/banking-customer-360-crm)**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎫 ResolveAI
+**AI customer support app**
 
-![Architecture](https://img.shields.io/badge/Architecture-Clean_Architecture-7C3AED?style=flat-square)
-
-**AI-Powered Customer Support Platform**
-
-A modular customer support workspace integrating AI-assisted ticket management.
-
-- Organization-scoped ticket management
-- Admin, Agent and Customer policies
-- AI-powered ticket classification
-- Priority recommendations
+- Tickets separated by organization
+- Admin, Agent and Customer rules
+- AI ticket sorting
+- Priority suggestions
 - Suggested replies and summaries
-- Human review workflows
-- AI evaluation runner
-
-**Stack**
+- Human review step
+- AI test runner
+- Built with Clean Architecture
 
 `ASP.NET Core` `React` `TypeScript` `EF Core` `SQL Server` `Gemini`
 
-<a href="https://github.com/Rohit-Rathod95/ResolveAI">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0284C7?style=for-the-badge&logo=github"/>
-</a>
+**[View project ➜](https://github.com/Rohit-Rathod95/ResolveAI)**
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 🎓 CampusFest — Event Management Platform
+### 🎓 CampusFest
+**College event management app**
 
-![Architecture](https://img.shields.io/badge/Focus-Concurrency_%26_Reliability-0891B2?style=flat-square)
-
-A full-stack campus event management application with student registrations, event management and administrative dashboards.
-
-- SQL Server RowVersion-based optimistic concurrency
-- Serializable transactions to prevent overbooking
-- Unique registration constraints
-- Live seat availability tracking
+- Student sign up, event management and admin dashboard
+- SQL Server RowVersion concurrency checks
+- Serializable transactions to stop overbooking
+- No duplicate registrations
+- Live seat count
 - Angular route guards and HTTP interceptors
-- Serilog request logging
-- Centralized ProblemDetails error handling
-
-**Stack**
+- Serilog request logs
+- Central error handling with ProblemDetails
 
 `ASP.NET Core` `Angular` `EF Core` `SQL Server` `JWT` `Serilog`
 
-<a href="https://github.com/Rohit-Rathod95/CampusFest">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-0284C7?style=for-the-badge&logo=github"/>
-</a>
+**[View project ➜](https://github.com/Rohit-Rathod95/CampusFest)**
 
 </td>
 </tr>
 </table>
 
-### ☁️ Cloud-Native & Serverless Systems
+## ☁️ Cloud and Serverless
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🧾 InvoiceIQ
+**AI invoice checker**
 
-![Architecture](https://img.shields.io/badge/Architecture-Serverless-FF9900?style=flat-square)
-
-**AI-Powered Invoice Intelligence**
-
-- Asynchronous four-Lambda pipeline
-- Amazon Textract document extraction
-- Gemini-powered invoice validation
-- Mathematical inconsistency detection
-- Invoice risk scoring from 0–100
-- DynamoDB status tracking
-- Automated data lifecycle controls
-
-**Stack**
+- Four Lambda functions running in the background
+- Reads documents with Amazon Textract
+- Checks invoices with Gemini
+- Finds math mistakes
+- Risk score from 0 to 100
+- Tracks status in DynamoDB
+- Automatic data cleanup rules
 
 `React` `AWS Lambda` `Textract` `Gemini` `S3` `DynamoDB`
 
-<a href="https://github.com/Rohit-Rathod95?tab=repositories&q=InvoiceIQ">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github"/>
-</a>
+**[View project ➜](https://github.com/Rohit-Rathod95?tab=repositories&q=InvoiceIQ)**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🚚 SmartDispatch
+**Live order tracking**
 
-![Architecture](https://img.shields.io/badge/Architecture-Event_Driven-FF9900?style=flat-square)
-
-**Real-Time Order Tracking System**
-
-- Live WebSocket location updates
-- Event-driven notification pipeline
-- Asynchronous message processing
-- Decoupled order and notification services
-- Real-time order status management
-
-**Stack**
+- Live location updates with WebSockets
+- Event based notifications
+- Background message processing
+- Separate order and notification services
+- Live order status
 
 `Node.js` `WebSocket` `API Gateway` `Lambda` `SQS` `EventBridge`
 
-<a href="https://github.com/Rohit-Rathod95?tab=repositories&q=SmartDispatch">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-0891B2?style=for-the-badge&logo=github"/>
-</a>
+**[View project ➜](https://github.com/Rohit-Rathod95?tab=repositories&q=SmartDispatch)**
 
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td colspan="2" valign="top">
 
-### 🏥 Rural Healthcare Record Continuity System
+### 🏥 Rural Healthcare Records
+**Keeping patient records connected (in progress)**
 
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-F59E0B?style=flat-square)
-
-Cloud infrastructure project exploring containerized healthcare services and infrastructure provisioning.
-
-- Terraform-managed AWS infrastructure
+- AWS setup managed with Terraform
 - VPC, subnets and NAT Gateway
 - RDS PostgreSQL
 - AWS Secrets Manager
-- Dockerized Node.js patient service
-- ECR and ECS Fargate deployment
-- IAM permission troubleshooting
-
-**Stack**
+- Node.js patient service in Docker
+- Deployed with ECR and ECS Fargate
+- Fixing IAM permission issues
 
 `Terraform` `AWS` `Docker` `Node.js` `PostgreSQL` `ECS`
 
@@ -520,79 +343,60 @@ Cloud infrastructure project exploring containerized healthcare services and inf
 </tr>
 </table>
 
-### 🤖 AI Engineering & Agentic Systems
+## 🤖 AI and Agents
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🎙️ VidyaVani
+**AI teacher**
 
-![AI](https://img.shields.io/badge/AI-RAG_%26_Voice-7C3AED?style=flat-square)
-
-**AI Teacher & RAG Platform**
-
-- Personalized multilingual lessons
-- AI-powered quiz generation
-- Voice-based interaction
+- Personal lessons in many languages
+- AI quizzes
+- Voice chat
 - Google Cloud TTS and Deepgram
-- Python RAG microservice
-- NCERT curriculum retrieval
+- Python RAG service
+- Searches NCERT syllabus
 - PostgreSQL with pgvector
 - Redis caching
 
-**Stack**
-
 `React` `Node.js` `Python` `Gemini` `Redis` `pgvector` `AWS Lambda`
 
-<a href="https://github.com/Rohit-Rathod95?tab=repositories&q=VidyaVani">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github"/>
-</a>
+**[View project ➜](https://github.com/Rohit-Rathod95?tab=repositories&q=VidyaVani)**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌍 Sahayak
+**Travel support with many agents**
 
-![AI](https://img.shields.io/badge/AI-Multi_Agent_System-7C3AED?style=flat-square)
-
-**Multi-Agent Travel Support Platform**
-
-- Specialized FAQ, Booking and Escalation agents
-- AWS Step Functions orchestration
+- Separate FAQ, Booking and Escalation agents
+- AWS Step Functions to manage the flow
 - Gemini function calling
-- Flight and hotel inventory validation
-- Real-time WebSocket communication
-- Structured escalation workflows
-
-**Stack**
+- Checks flight and hotel availability
+- Live chat with WebSockets
+- Clear process for passing on hard cases
 
 `React` `Node.js` `Lambda` `Step Functions` `DynamoDB` `Gemini`
 
-<a href="https://github.com/Rohit-Rathod95?tab=repositories&q=Sahayak">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github"/>
-</a>
+**[View project ➜](https://github.com/Rohit-Rathod95?tab=repositories&q=Sahayak)**
 
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td colspan="2" valign="top">
 
-### 🧠 AI Study Assistant Agent
+### 🧠 AI Study Assistant
+**Study helper on WhatsApp**
 
-![AI](https://img.shields.io/badge/AI-LangGraph_ReAct_Agent-7C3AED?style=flat-square)
-
-A WhatsApp-based educational AI agent supporting multimodal understanding and personalized learning.
-
-- LangGraph ReAct architecture
-- Dynamic tool selection and routing
-- Per-user conversational memory
-- Multimodal image understanding
-- Web search and study planning
-- Quiz and flashcard generation
-- Asynchronous webhook processing
-
-**Stack**
+- LangGraph ReAct agent
+- Picks the right tool by itself
+- Remembers each user's chat
+- Understands images
+- Web search and study plans
+- Quizzes and flashcards
+- Handles messages in the background
 
 `Python` `LangGraph` `LangChain` `Gemini` `Flask` `Twilio`
 
@@ -600,22 +404,21 @@ A WhatsApp-based educational AI agent supporting multimodal understanding and pe
 </tr>
 </table>
 
-### 📱 Mobile Applications
+## 📱 Mobile Apps
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 💪 MacroFit
+**Fitness and food app that works offline**
 
-**Offline-First Fitness & Nutrition Application**
-
-- Personalized BMR and TDEE calculations
-- Calorie and macronutrient planning
-- Rule-based diet budgeting
-- AI-powered gym coach
-- Configurable dietary preferences
-- Local data persistence
+- BMR and TDEE calculator
+- Calorie and macro planning
+- Diet budget based on rules
+- AI gym coach
+- Food preference settings
+- Saves data on the phone
 - Standalone EAS build
 
 `React Native` `Expo` `Gemini` `AsyncStorage`
@@ -624,35 +427,31 @@ A WhatsApp-based educational AI agent supporting multimodal understanding and pe
 <td width="50%" valign="top">
 
 ### 📚 Smart Student Life Assistant
+**AI study app**
 
-**AI-Powered Academic Companion**
-
-- Camera-based handwritten note scanning
-- On-device OCR using ML Kit
-- AI-generated summaries and quizzes
-- Personalized study planning
-- Firebase authentication
-- Offline data persistence
+- Scans handwritten notes with the camera
+- Reads text on the phone with ML Kit
+- AI summaries and quizzes
+- Personal study plans
+- Firebase login
+- Works with saved data offline
 
 `React Native` `Expo` `ML Kit` `Gemini` `Firebase`
 
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td colspan="2" valign="top">
 
 ### 🏙️ UrbanFix
+**Report city problems | Passed SIH 2025 internal round**
 
-![Achievement](https://img.shields.io/badge/SIH_2025-Internal_Round_Qualified-22C55E?style=flat-square)
-
-An AI-assisted civic issue reporting application connecting citizens with local authorities.
-
-- Geo-tagged complaint reporting
-- Image capture and GPS integration
-- AI-powered fake and duplicate report detection
-- Smart complaint prioritization
-- Real-time complaint status tracking
-- Google Maps integration
+- Reports with location
+- Photos and GPS
+- AI finds fake and duplicate reports
+- Sorts complaints by priority
+- Live status tracking
+- Google Maps
 
 `React Native` `Firebase` `AWS Bedrock` `Google Maps API`
 
@@ -660,40 +459,38 @@ An AI-assisted civic issue reporting application connecting citizens with local 
 </tr>
 </table>
 
-### ⚙️ Embedded Systems & Industrial IoT
+## ⚙️ Embedded and IoT
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏭 Industrial Predictive Maintenance
+### 🏭 Predictive Maintenance
+**Machine health monitoring**
 
-**Intelligent Equipment Health Monitoring**
-
-- ESP32 multi-sensor telemetry
-- Vibration, temperature, current and RPM acquisition
-- I2C, ADC, interrupts and 1-Wire interfaces
-- Machine-learning ensemble
-- AI-assisted root-cause diagnosis
-- Automated SMS and WhatsApp alerts
-- Streamlit monitoring dashboard
+- ESP32 with many sensors
+- Reads vibration, temperature, current and RPM
+- I2C, ADC, interrupts and 1-Wire
+- Group of machine learning models
+- AI helps find the cause of faults
+- SMS and WhatsApp alerts
+- Streamlit dashboard
 
 `ESP32` `C/C++` `Python` `XGBoost` `Gemini` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
 
-### ❤️ Smart Health Monitoring System
+### ❤️ Smart Health Monitor
+**Health device prototype**
 
-**Multi-Parameter Embedded Health Prototype**
-
-- Heart rate and SpO2 acquisition
-- Temperature measurement
-- Modular firmware state machine
-- Signal validation and smoothing
-- OLED and keypad interface
-- SD-card CSV logging
-- On-device HTTP report server
+- Heart rate and SpO2
+- Temperature
+- Firmware built as a state machine
+- Checks and smooths readings
+- OLED screen and keypad
+- CSV logs on SD card
+- Report page served from the device
 - WhatsApp alerts
 
 `ESP32` `C/C++` `MAX30102` `DS18B20` `Twilio`
@@ -701,17 +498,16 @@ An AI-assisted civic issue reporting application connecting citizens with local 
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td colspan="2" valign="top">
 
-### ❄️ Cold Chain Monitoring System
+### ❄️ Cold Chain Monitor
+**Tracks goods that must stay cold**
 
-An IoT-based shipment monitoring platform with temperature, humidity and GPS telemetry.
-
-- ESP32-based sensor data acquisition
-- GPS shipment tracking
-- Firebase real-time synchronization
-- React monitoring dashboard
-- Threshold-based temperature excursion alerts
+- ESP32 temperature and humidity sensors
+- GPS tracking
+- Live sync with Firebase
+- React dashboard
+- Alert when temperature crosses the limit
 
 `ESP32` `GPS` `Firebase` `HTTP` `React`
 
@@ -719,19 +515,16 @@ An IoT-based shipment monitoring platform with temperature, humidity and GPS tel
 </tr>
 </table>
 
-### 🏆 Hackathon Innovation
+## 🏆 Hackathon Project
 
 <table>
 <tr>
-<td>
+<td colspan="2" valign="top">
 
 ### 🌐 WorldSim
+**Runner up at SITNOVATE 2.0, 2026**
 
-![Achievement](https://img.shields.io/badge/SITNOVATE_2.0-RUNNER_UP-C0C0C0?style=flat-square)
-
-A real-time simulation platform developed during SITNOVATE 2.0 Hackathon in 2026.
-
-**Stack**
+- A real time simulation platform built during the hackathon
 
 `Python` `FastAPI` `React` `Firebase`
 
@@ -741,304 +534,94 @@ A real-time simulation platform developed during SITNOVATE 2.0 Hackathon in 2026
 
 <div align="center">
 
-<a href="https://github.com/Rohit-Rathod95?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_MY_REPOSITORIES-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
+**[See all my repositories ➜](https://github.com/Rohit-Rathod95?tab=repositories)**
 
 </div>
 
-<!-- ═══════════════════ SYSTEM DESIGN ═══════════════════ -->
-
-## 🏛️ My Engineering Approach
+### 🗺️ How I build
 
 ```mermaid
-flowchart TD
-    A[Understand the Problem] --> B[Define Requirements]
-    B --> C[Design System Architecture]
-    C --> D[Implement Core Functionality]
-    D --> E[Security and Validation]
-    E --> F[Testing and Debugging]
-    F --> G[Deployment and Monitoring]
-    G --> H[Continuous Improvement]
-    H --> A
-
-    style A fill:#1D4ED8,color:#fff
-    style C fill:#0891B2,color:#fff
-    style E fill:#7C3AED,color:#fff
-    style G fill:#059669,color:#fff
-    style H fill:#1D4ED8,color:#fff
+flowchart LR
+  A[Understand] --> B[Plan] --> C[Design] --> D[Build] --> E[Secure] --> F[Test] --> G[Deploy] --> H[Improve] --> A
+  classDef p fill:#ff5c93,color:#14122b,stroke:#14122b,stroke-width:3px
+  class A,B,C,D,E,F,G,H p
 ```
 
-**Engineering Principles**
+- Understand the problem before picking tools.
+- Keep solutions simple and easy to maintain.
+- Think about security and failures early.
+- Test what you assume.
+- Use AI as a tool, not in place of understanding.
 
-- Understand the problem before choosing technology.
-- Prefer simple, maintainable and modular solutions.
-- Design for security, reliability and failure handling.
-- Validate assumptions through testing.
-- Use AI as an engineering tool, not a substitute for understanding.
+<img src="assets/research.svg" width="100%" alt="Research"/>
 
-<!-- ═══════════════════ RESEARCH ═══════════════════ -->
-
-## 🔬 Research & Innovation
-
-### 📡 Optimal Power Allocation in 5G Communication
-
+### 📡 Power Allocation in 5G
 **A Channel-Gain and Compatibility-Aware Greedy Approach for QoS-Constrained NOMA Under Imperfect CSI**
 
-Co-authored a simulation-based research study investigating downlink power-domain NOMA for enhanced mobile broadband (eMBB) and ultra-reliable low-latency communication (URLLC) users.
+I co-authored this simulation study on downlink power-domain NOMA for mobile broadband (eMBB) and low delay (URLLC) users. It covers quality of service aware power sharing, uncertain channel information, user pairing, a greedy algorithm, a comparison with tabular Q-learning, and results at different SNR levels.
 
-**Research Focus**
+| Result at 10 dB SNR | Value |
+|:--|:-:|
+| Mean sum rate | **25.085 bps/Hz** |
+| Overall QoS satisfaction | **92.04%** |
+| URLLC satisfaction | **97.49%** |
 
-- 5G wireless communication
-- QoS-aware power allocation
-- Channel-state information uncertainty
-- Channel-gain and compatibility-aware user pairing
-- Greedy algorithm optimization
-- Tabular Q-learning comparison
-- Performance analysis under varying SNR
+`5G` `NOMA` `MATLAB` `QoS` `CSI` `SIC` `Wireless`
 
-<div align="center">
+<img src="assets/awards.svg" width="100%" alt="Awards and Certificate"/>
 
-| Simulation Metric at 10 dB SNR | Result |
-|:---|:---:|
-| Mean Sum Rate | **25.085 bps/Hz** |
-| Overall QoS Satisfaction | **92.04%** |
-| URLLC Satisfaction | **97.49%** |
+| | |
+|:-:|:--|
+| 🥈 | **Runner up, SITNOVATE 2.0 Hackathon (2026)**<br/>Built WorldSim with FastAPI, React and Firebase |
+| 🏅 | **Smart India Hackathon, passed internal round (2025)**<br/>UrbanFix, built with React Native and AWS Bedrock |
+| 🔬 | **Wireless research**<br/>Co-authored a study on 5G NOMA power allocation |
+| ☁️ | **AWS Certified Cloud Practitioner (CLF-C02)**<br/>July 2026 to July 2029. Covers cloud basics, security, networking, storage, compute and costs |
 
-</div>
-
-`5G` `NOMA` `MATLAB` `QoS` `CSI` `SIC` `Wireless Communications`
-
-<!-- ═══════════════════ CERTIFICATIONS ═══════════════════ -->
-
-## 🎖️ Certifications
-
-<table>
-<tr>
-<td align="center" width="120">
-
-<img width="90" src="https://skillicons.dev/icons?i=aws&theme=dark"/>
-
-</td>
-<td>
-
-### AWS Certified Cloud Practitioner
-
-**Amazon Web Services — CLF-C02**
-
-![Issued](https://img.shields.io/badge/Issued-July_2026-FF9900?style=flat-square)
-![Valid](https://img.shields.io/badge/Valid_Until-July_2029-22C55E?style=flat-square)
-
-Validated knowledge of AWS cloud computing, infrastructure, security, networking, storage, compute and cloud economics.
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════ ACHIEVEMENTS ═══════════════════ -->
-
-## 🏆 Achievements
-
-<table>
-<tr>
-<td align="center" width="100">
-
-# 🥈
-
-</td>
-<td>
-
-### Runner-Up — SITNOVATE 2.0 Hackathon
-
-**2026**
-
-Built **WorldSim**, a real-time simulation platform using FastAPI, React and Firebase.
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-# 🏅
-
-</td>
-<td>
-
-### Smart India Hackathon — Internal Round Qualification
-
-**2025**
-
-Selected for **UrbanFix**, an AI-assisted civic reporting platform using React Native and AWS Bedrock.
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-# 🔬
-
-</td>
-<td>
-
-### Wireless Communication Research
-
-Co-authored a simulation-based research study on QoS-aware power allocation in 5G NOMA under imperfect channel-state information.
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════ GITHUB ANALYTICS ═══════════════════ -->
-
-## 📊 GitHub Analytics
+<img src="assets/stats.svg" width="100%" alt="GitHub Stats"/>
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohit-Rathod95&theme=tokyonight"/>
-
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rohit-Rathod95&theme=tokyonight"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rohit-Rathod95&theme=tokyonight"/>
-
-<br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rohit-Rathod95&theme=tokyonight"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rohit-Rathod95&theme=tokyonight&utcOffset=5.5"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=Rohit-Rathod95&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8"/>
-
-</div>
-
-<!-- ═══════════════════ ACTIVITY GRAPH ═══════════════════ -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohit-Rathod95&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&custom_title=Every%20Commit%20Counts"/>
-
-</div>
-
-<!-- ═══════════════════ CONTRIBUTION SNAKE ═══════════════════ -->
-
-## 🐍 Contribution Snake
-
-<div align="center">
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohit-Rathod95&theme=radical" alt="Profile details"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rohit-Rathod95&theme=radical" alt="stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rohit-Rathod95&theme=radical" alt="repos-per-language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rohit-Rathod95&theme=radical" alt="most-commit-language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rohit-Rathod95&theme=radical&utcOffset=5.5" alt="productive-time"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=Rohit-Rathod95&theme=radical&hide_border=true" alt="Streak"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohit-Rathod95&bg_color=14122B&color=FF5C93&line=46C7F4&point=FFD84D&area=true&area_color=FF5C93&hide_border=true&custom_title=Every%20Commit%20Counts" alt="Activity graph"/>
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-Rathod95/Rohit-Rathod95/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rohit-Rathod95/Rohit-Rathod95/output/github-contribution-grid-snake.svg"/>
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Rohit-Rathod95/Rohit-Rathod95/output/github-contribution-grid-snake.svg"/>
+<img alt="Contribution snake" src="https://raw.githubusercontent.com/Rohit-Rathod95/Rohit-Rathod95/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
-<!-- ═══════════════════ LEARNING ROADMAP ═══════════════════ -->
+<img src="assets/learning.svg" width="100%" alt="What I Am Learning"/>
 
-## 🎯 Current Learning Roadmap
+| Area | Topics |
+|:--|:--|
+| 🏗️ Software | Advanced ASP.NET Core, distributed systems, microservices, system design, database speed, testing and reliability |
+| ☁️ Cloud | Infrastructure as Code, AWS containers, event driven design, cloud security, CI/CD |
+| 🤖 AI | Multiple agents, advanced RAG, testing LLMs, AI automation, context and memory |
+| ⚙️ Hardware | Industrial IoT, edge computing, predictive maintenance, connected devices |
 
-```text
-📦 ENGINEERING JOURNEY
-│
-├── 🏗️ SOFTWARE ENGINEERING
-│   ├── Advanced ASP.NET Core
-│   ├── Distributed Systems
-│   ├── Microservices Architecture
-│   ├── System Design
-│   ├── Database Optimization
-│   └── Software Testing & Reliability
-│
-├── ☁️ CLOUD ENGINEERING
-│   ├── Infrastructure as Code
-│   ├── AWS Container Services
-│   ├── Event-Driven Architecture
-│   ├── Cloud Security
-│   └── CI/CD Pipelines
-│
-├── 🤖 ARTIFICIAL INTELLIGENCE
-│   ├── Multi-Agent Orchestration
-│   ├── Advanced RAG Systems
-│   ├── LLM Evaluation
-│   ├── AI Workflow Automation
-│   └── Context & Memory Management
-│
-└── ⚙️ HARDWARE & SOFTWARE
-    ├── Industrial IoT
-    ├── Edge Computing
-    ├── Predictive Maintenance
-    └── Connected Embedded Systems
-```
+<img src="assets/education.svg" width="100%" alt="Education"/>
 
-<!-- ═══════════════════ EDUCATION ═══════════════════ -->
+### 🎓 Shri Ramdeobaba College of Engineering and Management
+**B.Tech in Electronics and Communication Engineering** | Nagpur, Maharashtra | 2023 to 2027
 
-## 🎓 Education
+Main subjects: Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Microprocessors and Microcontrollers, Analog and Digital Electronics, Communication Systems, IoT
 
-<table>
-<tr>
-<td>
-
-### Shri Ramdeobaba College of Engineering and Management
-
-**Bachelor of Technology — Electronics and Communication Engineering**
-
-📍 Nagpur, Maharashtra, India
-
-📅 2023 – 2027
-
-**Core Foundations**
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- Microprocessors & Microcontrollers
-- Analog and Digital Electronics
-- Communication Systems
-- Internet of Things
-
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════ CONNECT ═══════════════════ -->
-
-## 🤝 Let's Connect
+<img src="assets/contact.svg" width="100%" alt="Contact Me"/>
 
 <div align="center">
 
-I'm interested in meaningful collaborations involving backend engineering, cloud-native applications, artificial intelligence and connected systems.
+I would like to work with others on backend, cloud, AI and connected devices.
 
-<br/>
-
-<a href="https://portfolio-kj3k.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/rohit-rathod-31400a292/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:rohit2703rathod@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://codolio.com/profile/rohit_rathod">
-<img src="https://img.shields.io/badge/Codolio-6366F1?style=for-the-badge"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Always+Learning.;Always+Building.;Always+Improving.;Thanks+for+Visiting+My+Profile!" alt="Footer Typing SVG"/>
-
-<br/>
+<a href="https://portfolio-kj3k.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff5c93?style=for-the-badge&logo=vercel&logoColor=white&labelColor=14122b" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/rohit-rathod-31400a292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=14122b" alt="LinkedIn"/></a> <a href="mailto:rohit2703rathod@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=14122b" alt="Email"/></a> <a href="https://codolio.com/profile/rohit_rathod"><img src="https://img.shields.io/badge/Codolio-6366F1?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=14122b" alt="Codolio"/></a>
 
 ### `while (alive) { learn(); build(); improve(); }`
 
-**Curiosity drives learning. Engineering turns learning into impact.**
-
-⭐ Feel free to explore my repositories!
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:1D4ED8,100:06B6D4&height=150&section=footer"/>
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
 
 </div>
