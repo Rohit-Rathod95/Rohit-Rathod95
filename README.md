@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header-v2.svg" width="100%" alt="Rohit Rathod - Software, Cloud, AI and IoT"/>
+<img src="header-v3.svg" width="100%" alt="Rohit Rathod - Software, Cloud, AI and IoT"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF5C93&center=true&vCenter=true&width=800&lines=Hey+there!+I'm+Rohit+Rathod;Backend+%26+Full+Stack+Developer;AWS+Certified+Cloud+Practitioner;Building+Microservices+%26+Distributed+Systems;Developing+AI+Agents+%26+RAG+Systems;Connecting+Software+with+Hardware" alt="What I do"/>
 
@@ -14,6 +14,8 @@
 **I build software that works well, smart systems, and projects that connect software with hardware.**
 
 </div>
+
+<img src="ticker-top.svg" width="100%" alt="My areas"/>
 
 <img src="about-v2.svg" width="100%" alt="About Me"/>
 
@@ -199,7 +201,8 @@ xUnit, Serilog, Docker Compose
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Embedded and IoT
+#<img src="cat-hardware.svg" width="100%" alt="⚙️ Embedded and IoT"/>
+
 **Working with hardware**
 
 - ESP32 firmware
@@ -218,7 +221,8 @@ xUnit, Serilog, Docker Compose
 
 <img src="projects-v2.svg" width="100%" alt="Projects"/>
 
-## 🏗️ Business Apps and .NET
+<img src="cat-business.svg" width="100%" alt="🏗️ Business Apps and .NET"/>
+
 
 <table>
 <tr>
@@ -284,7 +288,8 @@ xUnit, Serilog, Docker Compose
 </tr>
 </table>
 
-## ☁️ Cloud and Serverless
+<img src="cat-cloud.svg" width="100%" alt="☁️ Cloud and Serverless"/>
+
 
 <table>
 <tr>
@@ -343,7 +348,8 @@ xUnit, Serilog, Docker Compose
 </tr>
 </table>
 
-## 🤖 AI and Agents
+<img src="cat-ai.svg" width="100%" alt="🤖 AI and Agents"/>
+
 
 <table>
 <tr>
@@ -404,7 +410,8 @@ xUnit, Serilog, Docker Compose
 </tr>
 </table>
 
-## 📱 Mobile Apps
+<img src="cat-mobile.svg" width="100%" alt="📱 Mobile Apps"/>
+
 
 <table>
 <tr>
@@ -459,7 +466,8 @@ xUnit, Serilog, Docker Compose
 </tr>
 </table>
 
-## ⚙️ Embedded and IoT
+<img src="cat-hardware.svg" width="100%" alt="⚙️ Embedded and IoT"/>
+
 
 <table>
 <tr>
@@ -515,7 +523,8 @@ xUnit, Serilog, Docker Compose
 </tr>
 </table>
 
-## 🏆 Hackathon Project
+<img src="cat-hackathon.svg" width="100%" alt="🏆 Hackathon Project"/>
+
 
 <table>
 <tr>
@@ -612,6 +621,8 @@ I co-authored this simulation study on downlink power-domain NOMA for mobile bro
 
 Main subjects: Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Microprocessors and Microcontrollers, Analog and Digital Electronics, Communication Systems, IoT
 
+<img src="battle.svg" width="100%" alt="Let us build something"/>
+
 <img src="contact-v2.svg" width="100%" alt="Contact Me"/>
 
 <div align="center">
@@ -621,6 +632,8 @@ I would like to work with others on backend, cloud, AI and connected devices.
 <a href="https://portfolio-kj3k.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff5c93?style=for-the-badge&logo=vercel&logoColor=white&labelColor=14122b" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/rohit-rathod-31400a292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=14122b" alt="LinkedIn"/></a> <a href="mailto:rohit2703rathod@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=14122b" alt="Email"/></a> <a href="https://codolio.com/profile/rohit_rathod"><img src="https://img.shields.io/badge/Codolio-6366F1?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=14122b" alt="Codolio"/></a>
 
 ### `while (alive) { learn(); build(); improve(); }`
+
+<img src="ticker-bottom.svg" width="100%" alt="Keep learning"/>
 
 <img src="footer-v2.svg" width="100%" alt="Thanks for visiting"/>
 
