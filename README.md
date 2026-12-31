@@ -10,7 +10,12 @@
 
 I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backend, full stack, cloud and AI, and I also like embedded systems and IoT.
 
-<img src="spider-wide.jpg" width="100%" alt="Spider-Man"/>
+<div align="center">
+
+<img src="spider-wide.jpg" width="49%" alt="Spider-Man"/>
+<img src="thunder.jpg" width="49%" alt="Thor with lightning"/>
+
+</div>
 
 <img src="hero-work.svg" width="100%" alt="Experience"/>
 
@@ -19,9 +24,11 @@ I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backen
 | **Backend Developer Intern, SyncUp** | Mar 2026 to Apr 2026 | Microservices, Redis, AWS, Gemini |
 | **Backend Developer Intern, Aylark** | Dec 2025 to Mar 2026 | REST APIs, login systems, PostgreSQL |
 
-<img src="ironman.jpg" width="100%" alt="Iron Man"/>
+<div align="center">
 
-<img src="strange.jpg" width="100%" alt="Doctor Strange at a portal"/>
+<img src="hulk.jpg" width="100%" alt="Hulk"/>
+
+</div>
 
 <img src="hero-skills.svg" width="100%" alt="Skills"/>
 
@@ -33,6 +40,13 @@ I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backen
 
 </div>
 
+<div align="center">
+
+<img src="ironman.jpg" width="49%" alt="Iron Man"/>
+<img src="strange.jpg" width="49%" alt="Doctor Strange"/>
+
+</div>
+
 <img src="hero-awards.svg" width="100%" alt="Achievements"/>
 
 - ☁️ AWS Certified Cloud Practitioner (July 2026)
@@ -40,7 +54,11 @@ I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backen
 - 🏅 Passed Smart India Hackathon internal round (2025)
 - 🔬 Co-authored a study on 5G power allocation
 
+<div align="center">
+
 <img src="panther.jpg" width="100%" alt="Black Panther"/>
+
+</div>
 
 <img src="hero-stats.svg" width="100%" alt="GitHub stats"/>
 
@@ -48,6 +66,12 @@ I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backen
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rohit-Rathod95&theme=github_dark" alt="GitHub stats"/>
 <img width="49%" src="https://streak-stats.demolab.com?user=Rohit-Rathod95&theme=dark&hide_border=true&ring=C1121F&fire=F2B134&currStreakLabel=F2B134" alt="Streak"/>
+
+</div>
+
+<div align="center">
+
+<img src="loki.jpg" width="100%" alt="Loki"/>
 
 </div>
 
