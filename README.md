@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="top.jpg" width="100%" alt="Rohit Rathod - Software, Cloud, AI and IoT"/>
+<img src="top.gif" width="100%" alt="Rohit Rathod - Software, Cloud, AI and IoT"/>
 
 <a href="https://portfolio-kj3k.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-c1121f?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0f" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/rohit-rathod-31400a292/"><img src="https://img.shields.io/badge/LinkedIn-c1121f?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0f" alt="LinkedIn"/></a> <a href="mailto:rohit2703rathod@gmail.com"><img src="https://img.shields.io/badge/Email-c1121f?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f" alt="Email"/></a> <a href="https://codolio.com/profile/rohit_rathod"><img src="https://img.shields.io/badge/Codolio-c1121f?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0a0a0f" alt="Codolio"/></a>
 
@@ -8,11 +8,9 @@
 
 <img src="hero-about.svg" width="100%" alt="About me"/>
 
-<img src="spiderman.jpg" align="right" width="30%" alt="Spider-Man"/>
-
 I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backend, full stack, cloud and AI, and I also like embedded systems and IoT.
 
-<br clear="both"/>
+<img src="spider-wide.jpg" width="100%" alt="Spider-Man"/>
 
 <img src="hero-work.svg" width="100%" alt="Experience"/>
 
@@ -22,6 +20,8 @@ I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backen
 | **Backend Developer Intern, Aylark** | Dec 2025 to Mar 2026 | REST APIs, login systems, PostgreSQL |
 
 <img src="ironman.jpg" width="100%" alt="Iron Man"/>
+
+<img src="strange.jpg" width="100%" alt="Doctor Strange at a portal"/>
 
 <img src="hero-skills.svg" width="100%" alt="Skills"/>
 
@@ -39,6 +39,8 @@ I am a final year ECE student at SRCOEM, Nagpur (2023 to 2027). I work on backen
 - 🥈 Runner up, SITNOVATE 2.0 Hackathon (2026)
 - 🏅 Passed Smart India Hackathon internal round (2025)
 - 🔬 Co-authored a study on 5G power allocation
+
+<img src="panther.jpg" width="100%" alt="Black Panther"/>
 
 <img src="hero-stats.svg" width="100%" alt="GitHub stats"/>
 
